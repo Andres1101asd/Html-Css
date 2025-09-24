@@ -32,10 +32,9 @@ nav ul{
 nav ul li a {
   display: inline-block;
   padding: 10px 20px;          /* Espacio interno → ancho x alto */
-  background: #200122;  /* fallback for old browsers */
-background: -webkit-linear-gradient(to bottom, #6f0000, #200122);  /* Chrome 10-25, Safari 5.1-6 */
-background: linear-gradient(to bottom, #6f0000, #200122); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
-   /* Color del botón */
+  background: #0575E6;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to top, #021B79, #0575E6);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to top, #021B79, #0575E6); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
   color: white;                /* Texto blanco */
   text-decoration: none;       /* Quita subrayado */
   border-radius: 10px;         /* Bordes redondeados (ajusta a tu gusto) */
